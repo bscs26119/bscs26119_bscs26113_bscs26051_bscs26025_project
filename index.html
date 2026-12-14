@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- This line makes the page fit phone screens -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mango Platform</title>
+<!-- Design is in style.css -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>🥭 Mango Platform</h1>
+    <!-- Menu: each link matches the id of a section below -->
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#exchange">Seed Exchange</a>
+      <a href="#farmer">Farmer Data Form</a>
+      <a href="#ai">Ask AI (Demo)</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- Section 1: Home -->
+  <section id="home">
+    <h2>Grow sweeter mangoes together</h2>
+    <p>Mango Platform is an idea for farmers to share what they know.</p>
+    <ol>
+      <li>Farmers trade mango seeds and share their growing data.</li>
+      <li>We test how sweet the fruit is.</li>
+      <li>AI learns which growing conditions give better fruit.</li>
+      <li>Research companies pay to use what the AI learns.</li>
+    </ol>
+    <p class="note">This is a student demo. The listings and numbers are made up.</p>
+  </section>
+
+  <!-- Section 2: Seed Exchange -->
+  <section id="exchange">
+    <h2>Seed Exchange</h2>
+    <p>Sample listings only.</p>
+    <div class="table-box">
+      <table>
+        <tr><th>Variety</th><th>Location</th><th>Seeds</th><th>Wants in return</th></tr>
+        <tr><td>Chaunsa</td><td>Multan</td><td>40</td><td>Sindhri seeds</td></tr>
+        <tr><td>Sindhri</td><td>Mirpur Khas</td><td>25</td><td>Anwar Ratol seeds</td></tr>
+        <tr><td>Anwar Ratol</td><td>Rahim Yar Khan</td><td>30</td><td>Chaunsa seeds</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- Section 3: Farmer Data Form -->
+  <section id="farmer">
+    <h2>Farmer Data Form</h2>
+    <!-- "required" stops the form from sending if a field is empty -->
+    <form id="dataForm">
+      <label>Farmer name
+        <input type="text" required pattern=".*\S.*" title="Please type a name">
+      </label>
+      <label>Mango variety
+        <select required>
+          <option value="">Choose one</option>
+          <option>Chaunsa</option><option>Sindhri</option><option>Anwar Ratol</option>
+        </select>
+      </label>
+      <label>Water
+        <select required><option value="">Choose one</option><option>Low</option><option>High</option></select>
+      </label>
+      <label>Soil
+        <select required><option value="">Choose one</option><option>Sandy</option><option>Clay</option></select>
+      </label>
+      <label>Fertilizer
+        <select required><option value="">Choose one</option><option>Yes</option><option>No</option></select>
+      </label>
+      <label class="check">
+        <input type="checkbox" required>
+        I agree that my data can be used for AI, including by research companies that pay for it.
+      </label>
+      <button type="submit">Send my data</button>
+      <p class="result" id="thanks" role="status"></p>
+    </form>
+  </section>
+
+  <!-- Section 4: Ask AI (Demo) -->
+  <section id="ai">
+    <h2>Ask AI (Demo)</h2>
+    <p class="note">Demo based on made-up data, not a live AI</p>
+    <form id="aiForm">
+      <label>Water
+        <select id="water"><option>Low</option><option>High</option></select>
+      </label>
+      <label>Soil
+        <select id="soil"><option>Sandy</option><option>Clay</option></select>
+      </label>
+      <label>Fertilizer
+        <select id="fert"><option>Yes</option><option>No</option></select>
+      </label>
+      <button type="submit">Show sweetness</button>
+      <!-- Brix is a measure of sugar in fruit juice -->
+      <p class="result" id="answer" role="status"></p>
+    </form>
+  </section>
+
+</main>
+
+<!-- Actions are in script.js -->
+<script src="script.js"></script>
+</body>
+</html>
